@@ -53,25 +53,11 @@
    },
    {
     "a": "08:00",
-    "b": "09:15",
-    "t": "Gym: pecho + bíceps + hombro",
-    "c": "trn",
-    "chk": true,
-    "k": "trn0800",
-    "n": "Pecho, bíceps y hombro",
-    "st": [
-     "Entrá en calor 5 min y movilidad de hombro",
-     "Hacé tu rutina de pecho, bíceps y hombro",
-     "Marcá cada ejercicio en la pestaña Rutina"
-    ]
-   },
-   {
-    "a": "09:15",
     "b": "18:00",
     "t": "Trabajo",
     "c": "wrk",
     "chk": true,
-    "k": "wrk0915"
+    "k": "wrk0800"
    },
    {
     "k": "voc1300",
@@ -99,20 +85,42 @@
     "tr": "voc"
    },
    {
-    "a": "21:00",
-    "b": "21:30",
+    "a": "20:00",
+    "b": "21:15",
+    "t": "Gym: pecho + bíceps + hombro",
+    "c": "trn",
+    "chk": true,
+    "k": "trn2000",
+    "n": "Pecho, bíceps y hombro",
+    "st": [
+     "Entrá en calor 5 min y movilidad de hombro",
+     "Hacé tu rutina de pecho, bíceps y hombro",
+     "Marcá cada ejercicio en la pestaña Rutina"
+    ]
+   },
+   {
+    "k": "dc2115",
+    "a": "21:15",
+    "b": "21:35",
+    "c": "fr",
+    "chk": true,
+    "t": "Ducha y relajo 20 min"
+   },
+   {
+    "a": "21:35",
+    "b": "22:05",
     "t": "Cena",
     "c": "fam",
     "chk": true,
-    "k": "fam2100"
+    "k": "fam2135"
    },
    {
-    "a": "21:30",
-    "b": "21:50",
+    "a": "22:05",
+    "b": "22:25",
     "t": "Caminata a la plaza",
     "c": "wk",
     "chk": true,
-    "k": "wk2130",
+    "k": "wk2205",
     "st": [
      "20 min a paso tranquilo",
      "Sin celular",
@@ -120,12 +128,12 @@
     ]
    },
    {
-    "a": "22:00",
-    "b": "23:00",
+    "a": "22:30",
+    "b": "23:30",
     "t": "Datos 1 h",
     "c": "stu",
     "chk": true,
-    "k": "stu2200",
+    "k": "stu2230",
     "n": "Python",
     "st": [
      "Seguí con el próximo ejercicio",
@@ -152,26 +160,11 @@
    },
    {
     "a": "08:00",
-    "b": "09:15",
-    "t": "Gym: front lever + tríceps",
-    "c": "trn",
-    "chk": true,
-    "k": "trn0800",
-    "n": "Prioridad: front lever (y back lever)",
-    "st": [
-     "Calentamiento de hombros y escápulas",
-     "Front lever primero, con la mente fresca",
-     "Back lever, tirón y core",
-     "Cerrá con tríceps"
-    ]
-   },
-   {
-    "a": "09:15",
     "b": "18:00",
     "t": "Trabajo",
     "c": "wrk",
     "chk": true,
-    "k": "wrk0915"
+    "k": "wrk0800"
    },
    {
     "a": "13:00",
@@ -215,23 +208,46 @@
    },
    {
     "a": "18:30",
-    "b": "21:00",
+    "b": "20:00",
     "t": "Tarde libre",
     "c": "fr",
     "chk": true,
     "k": "fr1830"
    },
    {
-    "a": "21:00",
-    "b": "21:30",
+    "a": "20:00",
+    "b": "21:15",
+    "t": "Gym: front lever + tríceps",
+    "c": "trn",
+    "chk": true,
+    "k": "trn2000",
+    "n": "Prioridad: front lever (y back lever)",
+    "st": [
+     "Calentamiento de hombros y escápulas",
+     "Front lever primero, con la mente fresca",
+     "Back lever, tirón y core",
+     "Cerrá con tríceps"
+    ]
+   },
+   {
+    "k": "dc2115",
+    "a": "21:15",
+    "b": "21:35",
+    "c": "fr",
+    "chk": true,
+    "t": "Ducha y relajo 20 min"
+   },
+   {
+    "a": "21:35",
+    "b": "22:05",
     "t": "Cena",
     "c": "fam",
     "chk": true,
-    "k": "fam2100"
+    "k": "fam2135"
    },
    {
-    "k": "fr2200",
-    "a": "22:00",
+    "k": "fr2205",
+    "a": "22:05",
     "b": "23:00",
     "c": "fr",
     "chk": true,
@@ -326,24 +342,11 @@
    },
    {
     "a": "08:00",
-    "b": "09:15",
-    "t": "Gym: pierna",
-    "c": "trn",
-    "chk": true,
-    "k": "trn0800",
-    "n": "Pierna",
-    "st": [
-     "Entrá en calor 5 min",
-     "Hacé tu rutina de pierna"
-    ]
-   },
-   {
-    "a": "09:15",
     "b": "18:00",
     "t": "Trabajo",
     "c": "wrk",
     "chk": true,
-    "k": "wrk0915"
+    "k": "wrk0800"
    },
    {
     "k": "voc1300",
@@ -371,20 +374,41 @@
     "tr": "voc"
    },
    {
-    "a": "21:00",
-    "b": "21:30",
+    "a": "20:00",
+    "b": "21:15",
+    "t": "Gym: pierna",
+    "c": "trn",
+    "chk": true,
+    "k": "trn2000",
+    "n": "Pierna",
+    "st": [
+     "Entrá en calor 5 min",
+     "Hacé tu rutina de pierna"
+    ]
+   },
+   {
+    "k": "dc2115",
+    "a": "21:15",
+    "b": "21:35",
+    "c": "fr",
+    "chk": true,
+    "t": "Ducha y relajo 20 min"
+   },
+   {
+    "a": "21:35",
+    "b": "22:05",
     "t": "Cena",
     "c": "fam",
     "chk": true,
-    "k": "fam2100"
+    "k": "fam2135"
    },
    {
-    "a": "21:30",
-    "b": "21:50",
+    "a": "22:05",
+    "b": "22:25",
     "t": "Caminata a la plaza",
     "c": "wk",
     "chk": true,
-    "k": "wk2130",
+    "k": "wk2205",
     "st": [
      "20 min a paso tranquilo",
      "Sin celular",
@@ -392,12 +416,12 @@
     ]
    },
    {
-    "a": "22:00",
-    "b": "23:00",
+    "a": "22:30",
+    "b": "23:30",
     "t": "Datos 1 h",
     "c": "stu",
     "chk": true,
-    "k": "stu2200",
+    "k": "stu2230",
     "n": "Estadística y machine learning",
     "st": [
      "Un tema de estadística (promedio, desvío…)",
@@ -484,38 +508,31 @@
     ]
    },
    {
-    "a": "21:30",
-    "b": "22:00",
+    "k": "dc2115",
+    "a": "21:15",
+    "b": "21:35",
+    "c": "fr",
+    "chk": true,
+    "t": "Ducha y relajo 20 min"
+   },
+   {
+    "a": "21:35",
+    "b": "22:05",
     "t": "Cena",
     "c": "fam",
     "chk": true,
-    "k": "fam2130"
+    "k": "fam2135"
    },
    {
-    "a": "22:00",
+    "a": "22:05",
     "b": "23:00",
     "t": "Libre",
     "c": "fr",
     "chk": true,
-    "k": "fr2200"
+    "k": "fr2205"
    }
   ],
   "6": [
-   {
-    "a": "10:00",
-    "b": "11:15",
-    "t": "Gym: front lever + tríceps",
-    "c": "trn",
-    "chk": true,
-    "k": "trn1000",
-    "n": "Prioridad: front lever (y bandera)",
-    "st": [
-     "Calentamiento de hombros y escápulas",
-     "Front lever primero",
-     "Bandera, tirón y core",
-     "Cerrá con tríceps"
-    ]
-   },
    {
     "a": "11:30",
     "b": "11:45",
@@ -556,20 +573,43 @@
     ]
    },
    {
-    "a": "21:00",
-    "b": "21:30",
+    "a": "20:00",
+    "b": "21:15",
+    "t": "Gym: front lever + tríceps",
+    "c": "trn",
+    "chk": true,
+    "k": "trn2000",
+    "n": "Prioridad: front lever (y bandera)",
+    "st": [
+     "Calentamiento de hombros y escápulas",
+     "Front lever primero",
+     "Bandera, tirón y core",
+     "Cerrá con tríceps"
+    ]
+   },
+   {
+    "k": "dc2115",
+    "a": "21:15",
+    "b": "21:35",
+    "c": "fr",
+    "chk": true,
+    "t": "Ducha y relajo 20 min"
+   },
+   {
+    "a": "21:35",
+    "b": "22:05",
     "t": "Cena",
     "c": "fam",
     "chk": true,
-    "k": "fam2100"
+    "k": "fam2135"
    },
    {
-    "a": "21:30",
-    "b": "21:50",
+    "a": "22:05",
+    "b": "22:25",
     "t": "Caminata a la plaza",
     "c": "wk",
     "chk": true,
-    "k": "wk2130",
+    "k": "wk2205",
     "st": [
      "20 min a paso tranquilo",
      "Sin celular",
