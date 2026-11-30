@@ -86,6 +86,11 @@ nav.tabs button{font-size:11px}nav.tabs button b{font-size:19px}
 .wat .btn{padding:7px 12px;font-size:14px;margin:2px 6px 2px 0;background:#3b8fd9;border-color:#3b8fd9}.wat .btn.sec{background:transparent;color:#2a76bb}
 .lg2{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mu);margin-top:6px}.lg2 i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}
 svg.ch{width:100%;height:auto;display:block}svg.ch text{fill:var(--mu);font-size:10px}
+.tg{display:inline-block;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:6px 10px;font:inherit;font-size:12px;margin:3px 4px 3px 0;cursor:pointer}.tg.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+#pcats{flex-wrap:wrap}#pcats button{flex:none;padding:8px 12px}
+.st3{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:5px 10px;font:inherit;font-size:12px;cursor:pointer}
+.cr{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 12px;margin-bottom:8px}.cr .two{display:grid;grid-template-columns:110px 1fr;gap:6px;margin-top:6px}.cr input{padding:7px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit;font-size:13px;width:100%}
+.dd{font-size:12px;font-weight:600;border-radius:999px;padding:1px 8px;display:inline-block;margin-top:2px}.dd.ok{background:#e1f5ee;color:#0F6E56}.dd.pr{background:#fff0e0;color:#9a5a00}.dd.vz{background:#fdeaea;color:#a32d2d}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -171,6 +176,7 @@ svg.ch{width:100%;height:auto;display:block}svg.ch text{fill:var(--mu);font-size
 <div class="card">
 <div class="fm">
 <input type="text" id="ptt" maxlength="80" placeholder="Nuevo pendiente (ej: pintar el auto)">
+<select id="pcc" aria-label="Categoría"></select>
 <div class="two">
 <input type="date" id="pdd" aria-label="Fecha límite">
 <select id="pii" aria-label="Importancia"><option value="3">Imp. alta</option><option value="2" selected>Imp. normal</option><option value="1">Imp. baja</option></select>
@@ -178,6 +184,27 @@ svg.ch{width:100%;height:auto;display:block}svg.ch text{fill:var(--mu);font-size
 <label class="ck2"><input type="checkbox" id="puu"> Es urgente aunque falte tiempo</label>
 <div><button class="btn" id="padd">Agregar</button><button class="btn sec" id="pcan" hidden>Cancelar</button></div>
 <div class="msg">Sin fecha límite también sirve. Con fecha, es urgente cuando faltan 7 días o menos.</div>
+</div>
+</div>
+<div class="sg" id="pcats"></div>
+<div class="card" style="padding:10px"><div class="fm two"><input type="text" id="cnm" maxlength="20" placeholder="Nueva categoría (ej: Moto)"><div><button class="btn sec" id="cadd" style="margin:0">Crear</button> <button class="btn sec" id="cdel" style="margin:0" hidden>Quitar</button></div></div></div>
+<div id="pcarwrap" hidden>
+<div id="pcar"></div>
+<div class="card">
+<h2 style="margin-top:0">Registrar service o arreglo</h2>
+<div class="fm">
+<input type="text" id="ltt" maxlength="60" placeholder="Qué se hizo (ej: Service Kavak Daytona)">
+<div class="two"><input type="date" id="ldd" aria-label="Fecha"><input type="text" inputmode="numeric" id="lkm" placeholder="Km del auto"></div>
+<div class="msg" style="margin:0">Tocá lo que se hizo:</div>
+<div id="lcomp"></div>
+<input type="text" id="lnt" maxlength="120" placeholder="Notas o costo (opcional)">
+<div><button class="btn" id="ladd">Guardar registro</button><button class="btn sec" id="lcan" hidden>Cancelar</button></div>
+</div>
+</div>
+<div class="card">
+<h2 style="margin-top:0">Agregar parte para controlar</h2>
+<div class="fm two"><input type="text" id="knm" maxlength="40" placeholder="Ej: Escobillas"><input type="text" inputmode="numeric" id="kiv" placeholder="Cada cuántos km"></div>
+<button class="btn sec" id="kadd">Agregar parte</button>
 </div>
 </div>
 <div class="sg" id="psg"></div>
@@ -286,7 +313,7 @@ function render(){
   Object.keys(per).forEach(function(c){var o=per[c];wc.appendChild(h('div',{class:'card',style:'border-left:5px solid '+S.cat[c][1]},[h('div',{class:'row'},[h('b',{text:S.cat[c][0]}),h('small',{text:o.nd+' de '+o.n+' sesiones'})]),h('div',{class:'row'},[h('small',{text:'Tiempo hecho'}),h('span',{text:fmt(o.d)+' de '+fmt(o.p)})])]))});
   rendP();rendW();rendG();rendF();
 }
-var psort='prio',editId=null;
+var psort='prio',editId=null,pcat='';
 var seedOK=true;
 function TD(){if(!st._tds&&seedOK){st._tds=1;st._td=[{id:'s1',t:'Pintar el auto',d:'',i:2,u:0,x:0},{id:'s2',t:'Cambiar manguera del aire acondicionado',d:'',i:2,u:0,x:0},{id:'s3',t:'Cambiar el filtro de agua PSA',d:'',i:2,u:0,x:0},{id:'s4',t:'Limpieza de sarro',d:'',i:2,u:0,x:0}]}return st._td||(st._td=[])}
 function days(t){if(!t.d)return null;var p=t.d.split('-');var a=new Date(+p[0],+p[1]-1,+p[2]);var b=new Date(now.getFullYear(),now.getMonth(),now.getDate());return Math.round((a-b)/864e5)}
@@ -299,6 +326,7 @@ function cmp(a,b){var da=days(a),db=days(b);if(da===null)da=9999;if(db===null)db
 function pitem(t,col){
   var sm=h('small',{});
   var im=t.i===3?['Alta','al']:t.i===1?['Baja','']:['Normal',''];
+  if(!pcat)sm.appendChild(h('span',{class:'bd',text:catOf(t)}));
   sm.appendChild(h('span',{class:'bd '+im[1],text:'Importancia '+im[0].toLowerCase()}));
   var n=days(t);
   sm.appendChild(h('span',{class:'bd'+(n!==null&&n<0?' vz':''),text:dl(t)}));
@@ -307,7 +335,7 @@ function pitem(t,col){
   return h('div',{class:'it'+(t.x?' done':''),style:'border-left-color:'+col},[h('button',{class:'ck','aria-label':'Marcar hecho','data-pa':'ck','data-id':t.id,text:t.x?'✓':''}),tt,h('button',{class:'ib','aria-label':'Editar','data-pa':'ed','data-id':t.id,text:'✎'}),h('button',{class:'ib','aria-label':'Borrar','data-pa':'del','data-id':t.id,text:'✕'})]);
 }
 function rendP(){
-  var all=TD(),open=all.filter(function(t){return !t.x}).sort(cmp),done=all.filter(function(t){return t.x});
+  fillCats();var all=TD().filter(function(t){return !pcat||catOf(t)===pcat}),open=all.filter(function(t){return !t.x}).sort(cmp),done=all.filter(function(t){return t.x});
   $('psub').textContent=done.length+' de '+all.length+' hechos';
   $('pbar').style.width=(all.length?done.length/all.length*100:0)+'%';
   var sg=$('psg');sg.textContent='';
@@ -327,11 +355,12 @@ function rendP(){
   }
   if(!open.length&&!done.length)pl.appendChild(h('div',{class:'msg',text:'No tenés pendientes. Agregá el primero arriba.'}));
   if(done.length){group('✅ Hechos',done,function(){return '#9a9a92'});pl.appendChild(h('button',{class:'btn sec','data-pa':'clr',text:'Borrar los hechos'}))}
+  rendCar();
   var pt=$('ptop');pt.textContent='';
   var hot=open.filter(function(t){return quad(t)===0||(days(t)!==null&&days(t)<=1)}).slice(0,3);
   if(hot.length){var bx=h('div',{class:'ptop'},[h('b',{text:'📝 Pendientes urgentes'})]);hot.forEach(function(t){bx.appendChild(h('div',{text:'• '+t.t+' — '+dl(t)}))});bx.appendChild(h('span',{class:'more','data-go':'pen',text:'Ver todos →'}));pt.appendChild(bx)}
 }
-function pform(t){editId=t?t.id:null;$('ptt').value=t?t.t:'';$('pdd').value=t?t.d:'';$('pii').value=t?String(t.i):'2';$('puu').checked=t?!!t.u:false;$('padd').textContent=t?'Guardar cambios':'Agregar';$('pcan').hidden=!t}
+function pform(t){editId=t?t.id:null;$('ptt').value=t?t.t:'';$('pdd').value=t?t.d:'';$('pii').value=t?String(t.i):'2';$('puu').checked=t?!!t.u:false;if(t)$('pcc').value=catOf(t);else if(pcat)$('pcc').value=pcat;$('padd').textContent=t?'Guardar cambios':'Agregar';$('pcan').hidden=!t}
 
 var forceR=false,gdel=false,fmo=0;
 function typed(id){var a=document.activeElement;return !!(a&&a.tagName==='INPUT'&&a.closest&&a.closest('#'+id))}
@@ -547,12 +576,104 @@ document.addEventListener('change',function(ev){
   save();forceR=true;render();forceR=false;
 });
 document.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.dataset&&ev.target.dataset.fa&&ev.target.tagName==='INPUT')ev.target.blur()});
+
+/* ---------- Categorías de pendientes ---------- */
+function CATS(){return st._cats&&st._cats.length?st._cats:['Casa','Auto','PC']}
+function catOf(t){return t.c||(t.id==='s1'?'Auto':'Casa')}
+function fillCats(){
+  var sl=$('pcc'),cur=sl.value,cs=CATS();
+  sl.textContent='';cs.forEach(function(c){sl.appendChild(h('option',{value:c,text:c}))});
+  sl.value=cs.indexOf(cur)>=0?cur:(pcat&&cs.indexOf(pcat)>=0?pcat:cs[0]);
+  var bar=$('pcats');bar.textContent='';
+  [''].concat(cs).forEach(function(c){bar.appendChild(h('button',{class:pcat===c?'on':'','data-pc':c,text:c||'Todas'}))});
+  $('cdel').hidden=!(pcat&&['Casa','Auto','PC'].indexOf(pcat)<0);
+}
+$('cadd').onclick=function(){var n=$('cnm').value.trim();if(!n){$('cnm').focus();return}var cs=CATS();if(cs.indexOf(n)<0)st._cats=cs.concat([n]);pcat=n;$('pcc').value=n;$('cnm').value='';save();render()};
+$('cdel').onclick=function(){if(!pcat)return;st._cats=CATS().filter(function(c){return c!==pcat});pcat='';save();render()};
+document.addEventListener('click',function(ev){var b=ev.target.closest('[data-pc]');if(!b)return;pcat=b.dataset.pc;if(pcat&&!editId)$('pcc').value=pcat;render()});
+/* ---------- Registro del auto (C3) ---------- */
+var CK=[['aceite','Aceite de motor',10000],['faceite','Filtro de aceite',10000],['faire','Filtro de aire',15000],['fhab','Filtro de habitáculo',15000],['caja','Aceite de caja',60000],['fdel','Frenos delanteros',30000],['ftra','Frenos traseros',40000],['alin','Alineación',10000],['bal','Balanceo',10000],['neum','Neumáticos',40000],['lfre','Líquido de frenos',40000],['refri','Refrigerante',60000],['bat','Batería',0],['dist','Distribución',0]];
+var lsel=[],editL=null;
+function CAR(){var c=st._car;if(!c){c={km:114285,kmd:iso(now),buy:{d:'2026-10-08',km:113312},comp:CK.map(function(x){return{id:x[0],n:x[1],iv:x[2],s:0,nt:''}}),log:[
+ {id:'l0',d:'2026-10-08',km:113312,t:'Compra del auto',it:[],nt:''},
+ {id:'l1',d:'',km:null,t:'Cambio de aceite de caja',it:['caja'],nt:'Antes de los 114.000 km. Completá km y fecha con ✎'},
+ {id:'l2',d:'',km:null,t:'Service Kavak en Daytona',it:['aceite','faceite','alin','bal'],nt:'Cambio de filtro, aceite, alineación y balanceo. Completá km y fecha con ✎'}]};if(seedOK)st._car=c}if(!c.comp)c.comp=[];if(!c.log)c.log=[];return c}
+function Cw(){var c=CAR();st._car=c;return c}
+function nkm(n){return n==null?'sin km':Math.round(n).toLocaleString('es-AR')+' km'}
+function dfm(d){return d?d.split('-').reverse().join('/'):'sin fecha'}
+function lastDone(c,id){var b=null;c.log.forEach(function(l){if(l.it&&l.it.indexOf(id)>=0&&l.km!=null&&(!b||l.km>b.km))b=l});return b}
+var SL=[['Sin dato','var(--mu)'],['✅ Bien','#1D9E75'],['⚠️ Atención','#e67e22'],['🔴 Mal','#c0392b']];
+function rendCar(){
+  var w=$('pcarwrap');if(!w)return;
+  w.hidden=pcat!=='Auto';if(pcat!=='Auto')return;
+  if(!forceR&&typed('v-pen'))return;
+  var c=CAR(),box=$('pcar');box.textContent='';
+  var k=c.km||0;
+  box.appendChild(h('div',{class:'card'},[h('h2',{style:'margin-top:0',text:'🚗 Citroën C3 2017'}),
+    h('div',{class:'sm'},[h('span',{text:'Comprado'}),h('span',{text:dfm(c.buy.d)+' · '+nkm(c.buy.km)}),h('span',{text:'Recorrido desde la compra'}),h('span',{text:nkm(Math.max(0,k-c.buy.km))})]),
+    h('div',{class:'msg',style:'margin-top:10px',text:'Kilometraje actual (actualizado '+dfm(c.kmd)+')'}),
+    inp({type:'text',inputmode:'numeric',class:'am','data-cf':'km',style:'width:100%;text-align:left;font-size:16px;margin-top:4px'},k||'')]));
+  box.appendChild(h('div',{class:'gh',text:'🔧 Estado de cada parte'}));
+  c.comp.forEach(function(p){
+    var ld=lastDone(c,p.id),dd=null;
+    var info=ld?'Último: '+nkm(ld.km)+' · hace '+nkm(Math.max(0,k-ld.km)).replace(' km','')+' km':'Último: sin registro';
+    if(ld&&p.iv>0){var rem=ld.km+p.iv-k;dd=rem<0?['vz','Vencido hace '+nkm(-rem)]:rem<=1500?['pr','Toca pronto: faltan '+nkm(rem)]:['ok','Al día: faltan '+nkm(rem)]}
+    var sl=SL[p.s||0];
+    var row=h('div',{class:'cr'},[
+      h('div',{class:'row'},[h('b',{text:p.n}),h('span',{},[h('button',{class:'st3',style:'color:'+sl[1]+';border-color:'+sl[1],'data-ca':'cs','data-id':p.id,text:sl[0]}),h('button',{class:'ib','aria-label':'Quitar','data-ca':'cx','data-id':p.id,text:'✕'})])]),
+      h('small',{style:'color:var(--mu);font-size:12px',text:info})]);
+    if(dd){row.appendChild(document.createElement('br'));row.appendChild(h('span',{class:'dd '+dd[0],text:dd[1]}))}
+    var two=h('div',{class:'two'},[inp({type:'text',inputmode:'numeric','data-cf':'iv','data-id':p.id,'aria-label':'Cada cuántos km',placeholder:'Cada km'},p.iv||''),inp({type:'text','data-cf':'nt','data-id':p.id,maxlength:'120','aria-label':'Nota',placeholder:'Cómo está / nota'},p.nt||'')]);
+    row.appendChild(two);box.appendChild(row);
+  });
+  box.appendChild(h('div',{class:'msg',text:'Los intervalos "Cada km" son de referencia: ajustalos con el manual del auto.'}));
+  box.appendChild(h('div',{class:'gh',text:'📒 Historial de services y arreglos'}));
+  var L=c.log.slice().sort(function(a,b){return (b.km==null?-1:b.km)-(a.km==null?-1:a.km)||(a.d<b.d?1:-1)});
+  L.forEach(function(l){
+    var chips=(l.it||[]).map(function(id){var q=c.comp.filter(function(x){return x.id===id})[0];return q?q.n:null}).filter(Boolean).join(' · ');
+    var t=h('div',{class:'t'},[document.createTextNode(l.t),h('small',{text:dfm(l.d)+' · '+nkm(l.km)}),chips?h('small',{text:chips}):document.createTextNode(''),l.nt?h('small',{text:l.nt}):document.createTextNode('')]);
+    box.appendChild(h('div',{class:'it',style:'border-left-color:#0F6E56'},[t,h('button',{class:'ib','aria-label':'Editar','data-ca':'le','data-id':l.id,text:'✎'}),h('button',{class:'ib','aria-label':'Borrar','data-ca':'lx','data-id':l.id,text:'✕'})]));
+  });
+  var lc=$('lcomp');lc.textContent='';
+  c.comp.forEach(function(p){lc.appendChild(h('button',{class:'tg'+(lsel.indexOf(p.id)>=0?' on':''),'data-ca':'lt','data-id':p.id,text:p.n}))});
+  $('ladd').textContent=editL?'Guardar cambios':'Guardar registro';$('lcan').hidden=!editL;
+}
+function lform(l){editL=l?l.id:null;lsel=l?(l.it||[]).slice():[];$('ltt').value=l?l.t:'';$('ldd').value=l?l.d:'';$('lkm').value=l&&l.km!=null?String(l.km):'';$('lnt').value=l?l.nt:''}
+$('ladd').onclick=function(){
+  var t=$('ltt').value.trim();if(!t){$('ltt').focus();return}
+  var kmv=$('lkm').value.trim()?parseN($('lkm').value):null;
+  var o={id:editL||uid(),d:$('ldd').value||'',km:kmv,t:t,it:lsel.slice(),nt:$('lnt').value.trim()};
+  var c=Cw();
+  if(editL)c.log=c.log.map(function(x){return x.id===editL?o:x});else c.log.push(o);
+  if(kmv!=null&&kmv>(c.km||0)){c.km=kmv;c.kmd=iso(now)}
+  lform(null);save();forceR=true;render();forceR=false;
+};
+$('lcan').onclick=function(){lform(null);forceR=true;render();forceR=false};
+$('kadd').onclick=function(){var n=$('knm').value.trim();if(!n){$('knm').focus();return}var c=Cw();c.comp.push({id:uid(),n:n,iv:parseN($('kiv').value),s:0,nt:''});$('knm').value='';$('kiv').value='';save();forceR=true;render();forceR=false};
+document.addEventListener('click',function(ev){
+  var t=ev.target.closest('[data-ca]');if(!t)return;
+  var a=t.dataset.ca,id=t.dataset.id,c=Cw();
+  if(a==='cs'){c.comp.forEach(function(p){if(p.id===id)p.s=((p.s||0)+1)%4});save()}
+  else if(a==='cx'){c.comp=c.comp.filter(function(p){return p.id!==id});save()}
+  else if(a==='lx'){c.log=c.log.filter(function(l){return l.id!==id});if(editL===id)lform(null);save()}
+  else if(a==='le'){var l=c.log.filter(function(x){return x.id===id})[0];if(l){lform(l);forceR=true;render();forceR=false;$('ltt').scrollIntoView({block:'center'});return}}
+  else if(a==='lt'){var i=lsel.indexOf(id);if(i>=0)lsel.splice(i,1);else lsel.push(id)}
+  forceR=true;render();forceR=false;
+});
+document.addEventListener('change',function(ev){
+  var t=ev.target;if(!t.dataset||!t.dataset.cf||t.tagName!=='INPUT')return;
+  var c=Cw(),f=t.dataset.cf;
+  if(f==='km'){var n=parseN(t.value);c.km=n;c.kmd=iso(now)}
+  else c.comp.forEach(function(p){if(p.id===t.dataset.id){if(f==='iv')p.iv=parseN(t.value);else p.nt=t.value.trim()}});
+  save();forceR=true;render();forceR=false;
+});
+document.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.dataset&&ev.target.dataset.cf&&ev.target.tagName==='INPUT')ev.target.blur()});
 function goTab(n){Array.prototype.forEach.call(document.querySelectorAll('#tabs button'),function(x){x.classList.toggle('on',x.dataset.t===n)});['hoy','sem','gym','pen','fin','mas'].forEach(function(t){$('v-'+t).hidden=(t!==n)});window.scrollTo(0,0)}
 $('padd').onclick=function(){
   var v=$('ptt').value.trim();if(!v){$('ptt').focus();return}
-  var o={t:v,d:$('pdd').value||'',i:+$('pii').value,u:$('puu').checked?1:0};
+  var o={t:v,d:$('pdd').value||'',i:+$('pii').value,u:$('puu').checked?1:0,c:$('pcc').value};
   var all=TD();
-  if(editId){all.forEach(function(t){if(t.id===editId){t.t=o.t;t.d=o.d;t.i=o.i;t.u=o.u}})}
+  if(editId){all.forEach(function(t){if(t.id===editId){t.t=o.t;t.d=o.d;t.i=o.i;t.u=o.u;t.c=o.c}})}
   else{o.id='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);o.x=0;all.push(o)}
   save();pform(null);render();
 };
