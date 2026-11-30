@@ -48,7 +48,7 @@
     "b": "08:00",
     "t": "Llevar a Helena al jardín",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam0715"
    },
    {
@@ -70,57 +70,40 @@
     "b": "18:00",
     "t": "Trabajo",
     "c": "wrk",
-    "chk": false,
+    "chk": true,
     "k": "wrk0915"
    },
    {
+    "k": "voc1300",
     "a": "13:00",
-    "b": "13:15",
-    "t": "Logística 15 min",
-    "c": "lg",
+    "b": "13:20",
+    "c": "voc",
     "chk": true,
-    "k": "lg1300",
-    "n": "Libro de Logística comercial",
+    "t": "Lectura de vocabulario 15-20 min",
+    "n": "Palabras nuevas",
     "st": [
-     "Abrí el libro donde quedaste",
-     "Leé un apartado (unos 15 min)",
-     "Anotá 1 idea y 1 término nuevo"
+     "Buscá una palabra de tu zona en el Diccionario de americanismos",
+     "Compará con lo que dice el DLE",
+     "Anotá 2 palabras y usalas mañana"
     ],
     "ln": [
      [
-      "Libro gratis: Logística comercial",
-      "https://libreria.educacion.gob.es/ebook/176064/free_download"
-     ]
-    ],
-    "tr": "lib"
-   },
-   {
-    "a": "18:00",
-    "b": "18:30",
-    "t": "Inglés 30 min",
-    "c": "eng",
-    "chk": true,
-    "k": "eng1800",
-    "n": "Gramática",
-    "st": [
-     "Elegí una lección de gramática",
-     "Hacé los ejercicios",
-     "Anotá los errores para repasar"
-    ],
-    "ln": [
+      "Diccionario de americanismos",
+      "https://www.rae.es/recursos/diccionarios/damer"
+     ],
      [
-      "LearnEnglish (British Council)",
-      "https://learnenglish.britishcouncil.org/"
+      "Palabra del día (DLE)",
+      "https://dle.rae.es"
      ]
     ],
-    "tr": "gram"
+    "tr": "voc"
    },
    {
     "a": "21:00",
     "b": "21:30",
     "t": "Cena",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam2100"
    },
    {
@@ -164,7 +147,7 @@
     "b": "08:00",
     "t": "Llevar a Helena al jardín",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam0715"
    },
    {
@@ -186,7 +169,7 @@
     "b": "18:00",
     "t": "Trabajo",
     "c": "wrk",
-    "chk": false,
+    "chk": true,
     "k": "wrk0915"
    },
    {
@@ -226,14 +209,15 @@
       "BBC Learning English",
       "https://www.bbc.co.uk/learningenglish"
      ]
-    ]
+    ],
+    "tr": "gram"
    },
    {
     "a": "18:30",
     "b": "21:00",
     "t": "Tarde libre",
     "c": "fr",
-    "chk": false,
+    "chk": true,
     "k": "fr1830"
    },
    {
@@ -241,40 +225,23 @@
     "b": "21:30",
     "t": "Cena",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam2100"
    },
    {
+    "k": "fr2200",
     "a": "22:00",
     "b": "23:00",
-    "t": "Datos 1 h",
-    "c": "stu",
+    "c": "fr",
     "chk": true,
-    "k": "stu2200",
-    "n": "SQL",
-    "st": [
-     "Un tema (SELECT, WHERE, JOIN…)",
-     "Practicá 5 consultas",
-     "Anotá las que te salieron mal"
-    ],
-    "ln": [
-     [
-      "SQLBolt (práctica de SQL)",
-      "https://sqlbolt.com"
-     ],
-     [
-      "Cursos de SQL gratis en español",
-      "https://hackceleration.com/es/curso/gratis/sql"
-     ]
-    ],
-    "tr": "sql"
+    "t": "Libre"
    }
   ],
   "3": [
    {
     "a": "07:30",
-    "b": "08:00",
-    "t": "Viaje: lectura de logística 30 min",
+    "b": "07:50",
+    "t": "Viaje: lectura de logística 20 min",
     "c": "lg",
     "chk": true,
     "k": "lg0730",
@@ -296,33 +263,31 @@
     "b": "18:00",
     "t": "Trabajo (oficina)",
     "c": "wrk",
-    "chk": false,
+    "chk": true,
     "k": "wrk0900"
    },
    {
     "a": "18:00",
     "b": "18:30",
-    "t": "Viaje: vocabulario 30 min",
-    "c": "voc",
+    "t": "Viaje: inglés 30 min",
+    "c": "eng",
     "chk": true,
-    "k": "voc1800",
-    "n": "Escuchar y anotar palabras",
+    "k": "eng1800",
+    "n": "Escuchar y practicar",
     "st": [
-     "Escuchá un episodio",
-     "Anotá 2 o 3 palabras nuevas",
-     "Buscá una en el DLE y escribí una frase tuya"
+     "Mirá una charla corta con subtítulos en inglés",
+     "Resumila en voz alta, en 5 frases"
     ],
     "ln": [
      [
-      "Podcast: Palabras y palabrejas",
-      "https://colombiaaprende.edu.co/recurso-coleccion/palabras-y-palabrejas"
+      "TED Talks",
+      "https://www.ted.com/talks"
      ],
      [
-      "Palabra del día (DLE)",
-      "https://dle.rae.es"
+      "Cambridge English: actividades",
+      "https://www.cambridgeenglish.org/learning-english/"
      ]
-    ],
-    "tr": "pod"
+    ]
    },
    {
     "a": "20:15",
@@ -343,7 +308,7 @@
     "b": "22:00",
     "t": "Cena",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam2130"
    },
    {
@@ -351,7 +316,7 @@
     "b": "23:00",
     "t": "Libre",
     "c": "fr",
-    "chk": false,
+    "chk": true,
     "k": "fr2200"
    }
   ],
@@ -361,7 +326,7 @@
     "b": "08:00",
     "t": "Llevar a Helena al jardín",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam0715"
    },
    {
@@ -383,58 +348,40 @@
     "b": "18:00",
     "t": "Trabajo",
     "c": "wrk",
-    "chk": false,
+    "chk": true,
     "k": "wrk0915"
    },
    {
+    "k": "voc1300",
     "a": "13:00",
-    "b": "13:15",
-    "t": "Logística 15 min",
-    "c": "lg",
+    "b": "13:20",
+    "c": "voc",
     "chk": true,
-    "k": "lg1300",
-    "n": "Curso de cadena de suministro",
+    "t": "Lectura de vocabulario 15-20 min",
+    "n": "Palabras nuevas",
     "st": [
-     "Hacé la próxima lección del curso",
-     "Anotá 1 idea útil para tu trabajo"
+     "Buscá una palabra de tu zona en el Diccionario de americanismos",
+     "Compará con lo que dice el DLE",
+     "Anotá 2 palabras y usalas mañana"
     ],
     "ln": [
      [
-      "Curso gratis: Cadena de suministro (Alison)",
-      "https://alison.com/es/curso/gestion-de-la-cadena-de-suministro-y-logistica"
-     ]
-    ],
-    "tr": "cur"
-   },
-   {
-    "a": "18:00",
-    "b": "18:30",
-    "t": "Inglés 30 min",
-    "c": "eng",
-    "chk": true,
-    "k": "eng1800",
-    "n": "Speaking",
-    "st": [
-     "Mirá una charla corta con subtítulos en inglés",
-     "Resumila en voz alta, en 5 frases"
-    ],
-    "ln": [
-     [
-      "TED Talks",
-      "https://www.ted.com/talks"
+      "Diccionario de americanismos",
+      "https://www.rae.es/recursos/diccionarios/damer"
      ],
      [
-      "Cambridge English: actividades",
-      "https://www.cambridgeenglish.org/learning-english/"
+      "Palabra del día (DLE)",
+      "https://dle.rae.es"
      ]
-    ]
+    ],
+    "tr": "voc"
    },
    {
     "a": "21:00",
     "b": "21:30",
     "t": "Cena",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam2100"
    },
    {
@@ -479,40 +426,38 @@
    {
     "a": "07:30",
     "b": "08:00",
-    "t": "Viaje: vocabulario 30 min",
-    "c": "voc",
+    "t": "Viaje: inglés 30 min",
+    "c": "eng",
     "chk": true,
-    "k": "voc0730",
-    "n": "Escuchar y anotar palabras",
+    "k": "eng0730",
+    "n": "Escuchar y practicar",
     "st": [
-     "Escuchá un episodio",
-     "Anotá 2 o 3 palabras nuevas",
-     "Buscá una en el DLE y escribí una frase tuya"
+     "Mirá una charla corta con subtítulos en inglés",
+     "Resumila en voz alta, en 5 frases"
     ],
     "ln": [
      [
-      "Podcast: Palabrita",
-      "https://podcasts.apple.com/sv/podcast/palabrita/id1590915924"
+      "TED Talks",
+      "https://www.ted.com/talks"
      ],
      [
-      "Palabra del día (DLE)",
-      "https://dle.rae.es"
+      "Cambridge English: actividades",
+      "https://www.cambridgeenglish.org/learning-english/"
      ]
-    ],
-    "tr": "pod"
+    ]
    },
    {
     "a": "09:00",
     "b": "18:00",
     "t": "Trabajo (oficina)",
     "c": "wrk",
-    "chk": false,
+    "chk": true,
     "k": "wrk0900"
    },
    {
     "a": "18:00",
-    "b": "18:30",
-    "t": "Viaje: lectura de logística 30 min",
+    "b": "18:20",
+    "t": "Viaje: lectura de logística 20 min",
     "c": "lg",
     "chk": true,
     "k": "lg1800",
@@ -548,7 +493,7 @@
     "b": "22:00",
     "t": "Cena",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam2130"
    },
    {
@@ -556,30 +501,30 @@
     "b": "23:00",
     "t": "Libre",
     "c": "fr",
-    "chk": false,
+    "chk": true,
     "k": "fr2200"
    }
   ],
   "6": [
    {
     "a": "10:00",
-    "b": "11:00",
-    "t": "Datos 1 h",
-    "c": "stu",
+    "b": "10:15",
+    "t": "Logística 15 min",
+    "c": "lg",
     "chk": true,
-    "k": "stu1000",
-    "n": "Proyecto propio",
+    "k": "lg1000",
+    "n": "Curso de cadena de suministro",
     "st": [
-     "Armá un mini análisis con tus datos de viajes",
-     "Limpiá los datos y calculá 2 métricas",
-     "Anotá una conclusión"
+     "Hacé la próxima lección del curso",
+     "Anotá 1 idea útil para tu trabajo"
     ],
     "ln": [
      [
-      "Kaggle Learn",
-      "https://www.kaggle.com/learn"
+      "Curso gratis: Cadena de suministro (Alison)",
+      "https://alison.com/es/curso/gestion-de-la-cadena-de-suministro-y-logistica"
      ]
-    ]
+    ],
+    "tr": "cur"
    },
    {
     "a": "18:00",
@@ -605,7 +550,7 @@
     "b": "21:30",
     "t": "Cena",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam2100"
    },
    {
@@ -620,30 +565,6 @@
      "Sin celular",
      "Si podés, hacé una vuelta completa a la plaza"
     ]
-   },
-   {
-    "a": "22:00",
-    "b": "22:20",
-    "t": "Vocabulario 20 min",
-    "c": "voc",
-    "chk": true,
-    "k": "voc2200",
-    "n": "Palabras de nuestra región",
-    "st": [
-     "Buscá una palabra de tu zona en el Diccionario de americanismos",
-     "Compará con lo que dice el DLE",
-     "Anotá 2 palabras y usalas mañana"
-    ],
-    "ln": [
-     [
-      "Diccionario de americanismos",
-      "https://www.rae.es/recursos/diccionarios/damer"
-     ],
-     [
-      "Palabra del día (DLE)",
-      "https://dle.rae.es"
-     ]
-    ]
    }
   ],
   "0": [
@@ -652,7 +573,7 @@
     "b": "13:00",
     "t": "Mañana libre",
     "c": "fr",
-    "chk": false,
+    "chk": true,
     "k": "fr0900"
    },
    {
@@ -680,40 +601,17 @@
     ]
    },
    {
-    "a": "20:30",
-    "b": "21:00",
-    "t": "Inglés 30 min",
-    "c": "eng",
-    "chk": true,
-    "k": "eng2030",
-    "n": "Listening",
-    "st": [
-     "Mirá un video sin subtítulos",
-     "Anotá 5 palabras nuevas"
-    ],
-    "ln": [
-     [
-      "TED Talks",
-      "https://www.ted.com/talks"
-     ],
-     [
-      "BBC Learning English",
-      "https://www.bbc.co.uk/learningenglish"
-     ]
-    ]
-   },
-   {
     "a": "21:00",
     "b": "21:30",
     "t": "Cena",
     "c": "fam",
-    "chk": false,
+    "chk": true,
     "k": "fam2100"
    },
    {
     "a": "21:30",
     "b": "21:50",
-    "t": "Vocabulario 20 min",
+    "t": "Lectura de vocabulario 15-20 min",
     "c": "voc",
     "chk": true,
     "k": "voc2130",
@@ -731,7 +629,8 @@
       "Anki (repaso de palabras)",
       "https://apps.ankiweb.net"
      ]
-    ]
+    ],
+    "tr": "voc"
    },
    {
     "a": "22:00",
@@ -866,6 +765,10 @@
   },
   "pod": {
    "n": "Vocabulario con podcast",
+   "u": "Episodio"
+  },
+  "voc": {
+   "n": "Vocabulario (lectura)",
    "u": "Episodio"
   }
  }
