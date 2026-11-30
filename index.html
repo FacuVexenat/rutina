@@ -139,6 +139,8 @@ svg.ch{width:100%;height:auto;display:block}svg.ch text{fill:var(--mu);font-size
 <div class="fm">
 <input type="text" id="gnm" maxlength="30" placeholder="Nombre de la rutina (ej: Empuje)">
 <div><button class="btn sec" id="grn">Renombrar la elegida</button><button class="btn sec" id="gnew">Crear rutina nueva</button><button class="btn sec" id="gdl">Borrar la elegida</button></div>
+<div class="msg" style="margin-top:10px">Plan de calistenia: front lever (prioridad), back lever, bandera y pino básico, repartido en tus días.</div>
+<div><button class="btn" id="gtpl">📋 Cargar plan de front lever</button></div>
 </div>
 </div>
 </section>
@@ -392,6 +394,44 @@ $('gadd').onclick=function(){
 $('grn').onclick=function(){var c=gcur(),n=$('gnm').value.trim();if(!c.r||!n){$('gmsg').textContent='Elegí una rutina y escribí el nombre nuevo.';return}var g=Gw();g.r.forEach(function(x){if(x.id===c.r.id)x.n=n});$('gnm').value='';save();forceR=true;render();forceR=false};
 $('gnew').onclick=function(){var c=gcur(),n=$('gnm').value.trim();if(!n){$('gnm').focus();$('gmsg').textContent='Escribí el nombre de la rutina nueva.';return}var g=Gw(),id=uid();g.r.push({id:id,n:n,ex:[]});g.p[c.wd]=id;$('gnm').value='';save();forceR=true;render();forceR=false};
 $('gdl').onclick=function(){var c=gcur();if(!c.r)return;if(!gdel){gdel=true;forceR=true;render();forceR=false;return}gdel=false;var g=Gw();g.r=g.r.filter(function(x){return x.id!==c.r.id});Object.keys(g.p).forEach(function(w){if(g.p[w]===c.r.id)delete g.p[w]});save();forceR=true;render();forceR=false};
+
+var TPL=[
+ {id:'tplP1',n:'Pecho 1 (lunes)',wd:1,ex:[]},
+ {id:'tplFA',n:'Front A (martes)',wd:2,ex:[
+  ['Movilidad de hombros + scap pulls','2x10','Calentamiento, escápulas activas'],
+  ['Front lever: mejor progresión (tuck avanzado / una pierna / straddle)','5x8-12 s','Isométrico. Con 12 s limpios, pasá a la siguiente progresión'],
+  ['Front lever raises (negativas lentas)','4x4-5','Bajada de 4-5 s desde colgado invertido'],
+  ['Dominadas con lastre','4x5-6','Pecho a la barra, bajada controlada'],
+  ['Remo invertido con pies elevados','3x8-10','Cuerpo recto, escápulas juntas'],
+  ['Back lever (tuck / skin the cat)','3x8-10 s','Hombros sanos: bajá lento y sin rebotar'],
+  ['Elevación de piernas colgado','3x8-10','Subí a la barra si podés'],
+  ['Fondos en paralelas (tríceps)','3x8-10','Codos cerca del cuerpo'],
+  ['Extensión de tríceps en polea','3x12','']]},
+ {id:'tplPierna',n:'Pierna (jueves)',wd:4,ex:[]},
+ {id:'tplP2',n:'Pecho 2 + pino (viernes)',wd:5,ex:[
+  ['Pino contra la pared (pecho a la pared)','4x20-30 s','Pino nivel básico: cuerpo alineado, empujá el piso'],
+  ['Pike push-ups','3x6-8','Hombros sobre las manos'],
+  ['Caminata de pared (wall walk)','3x3','Subí hasta donde controles']]},
+ {id:'tplFB',n:'Front B (sábado)',wd:6,ex:[
+  ['Movilidad de hombros + scap pulls','2x10','Calentamiento'],
+  ['Front lever: misma progresión del martes','5x8-12 s','Mismos tiempos, buscá más limpieza'],
+  ['Remo en front lever (tuck / avanzado)','3x5-6','Tirón dinámico con el cuerpo horizontal'],
+  ['Bandera (human flag): vertical / tuck flag','4x5-8 s por lado','Brazo de arriba empuja, el de abajo tira'],
+  ['Elevaciones laterales colgado (side raises)','3x5 por lado','Fuerza oblicua para la bandera'],
+  ['Dominadas explosivas','4x6-8',''],
+  ['L-sit en paralelas','4x15-20 s','Piernas rectas'],
+  ['Press francés (tríceps)','3x10','']]}
+];
+$('gtpl').onclick=function(){
+  var g=Gw(),n=0;
+  TPL.forEach(function(t){
+    var ex=g.r.filter(function(x){return x.id===t.id})[0];
+    if(!ex){g.r.push({id:t.id,n:t.n,ex:t.ex.map(function(e){return{id:uid(),t:e[0],s:e[1],w:e[2]}})});n++}
+    if(!g.p[t.wd])g.p[t.wd]=t.id;
+  });
+  $('gmsg').textContent=n?'Plan cargado: '+n+' rutinas nuevas asignadas a lun, mar, jue, vie y sáb. Agregá tus ejercicios de pecho y pierna.':'El plan ya estaba cargado.';
+  save();forceR=true;render();forceR=false;
+};
 /* ---------- Finanzas ---------- */
 var MN=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
 function FN(){var f=st._fin;if(!f){f={fx:[],vr:[{id:'visa',n:'Visa'},{id:'mc',n:'Mastercard'}],m:{}};if(seedOK)st._fin=f}if(!f.m)f.m={};if(!f.fx)f.fx=[];if(!f.vr)f.vr=[];return f}

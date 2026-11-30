@@ -54,15 +54,15 @@
    {
     "a": "08:00",
     "b": "09:15",
-    "t": "Gym",
+    "t": "Gym: pecho + bíceps + hombro",
     "c": "trn",
     "chk": true,
     "k": "trn0800",
-    "n": "Empuje: pecho, hombros y tríceps",
+    "n": "Pecho, bíceps y hombro",
     "st": [
-     "Calentá 10 min (movilidad y series de aproximación)",
-     "4 o 5 ejercicios principales, 3 o 4 series cada uno",
-     "Cerrá con 5 min de estiramiento"
+     "Entrá en calor 5 min y movilidad de hombro",
+     "Hacé tu rutina de pecho, bíceps y hombro",
+     "Marcá cada ejercicio en la pestaña Rutina"
     ]
    },
    {
@@ -153,15 +153,16 @@
    {
     "a": "08:00",
     "b": "09:15",
-    "t": "Gym",
+    "t": "Gym: front lever + tríceps",
     "c": "trn",
     "chk": true,
     "k": "trn0800",
-    "n": "Tirón: espalda y bíceps",
+    "n": "Prioridad: front lever (y back lever)",
     "st": [
-     "Calentá 10 min (movilidad y series de aproximación)",
-     "4 o 5 ejercicios principales, 3 o 4 series cada uno",
-     "Cerrá con 5 min de estiramiento"
+     "Calentamiento de hombros y escápulas",
+     "Front lever primero, con la mente fresca",
+     "Back lever, tirón y core",
+     "Cerrá con tríceps"
     ]
    },
    {
@@ -290,18 +291,12 @@
     ]
    },
    {
+    "k": "fr2015",
     "a": "20:15",
     "b": "21:15",
-    "t": "Gym",
-    "c": "trn",
+    "c": "fr",
     "chk": true,
-    "k": "trn2015",
-    "n": "Piernas y glúteos",
-    "st": [
-     "Calentá 10 min (movilidad y series de aproximación)",
-     "4 o 5 ejercicios principales, 3 o 4 series cada uno",
-     "Cerrá con 5 min de estiramiento"
-    ]
+    "t": "Descanso (sin gym)"
    },
    {
     "a": "21:30",
@@ -332,15 +327,14 @@
    {
     "a": "08:00",
     "b": "09:15",
-    "t": "Gym",
+    "t": "Gym: pierna",
     "c": "trn",
     "chk": true,
     "k": "trn0800",
-    "n": "Torso completo",
+    "n": "Pierna",
     "st": [
-     "Calentá 10 min (movilidad y series de aproximación)",
-     "4 o 5 ejercicios principales, 3 o 4 series cada uno",
-     "Cerrá con 5 min de estiramiento"
+     "Entrá en calor 5 min",
+     "Hacé tu rutina de pierna"
     ]
    },
    {
@@ -477,15 +471,16 @@
    {
     "a": "20:15",
     "b": "21:15",
-    "t": "Gym",
+    "t": "Gym: pecho + bíceps + hombro + pino",
     "c": "trn",
     "chk": true,
     "k": "trn2015",
-    "n": "Cuerpo completo y core",
+    "n": "Incluye pino nivel básico",
     "st": [
-     "Calentá 10 min (movilidad y series de aproximación)",
-     "4 o 5 ejercicios principales, 3 o 4 series cada uno",
-     "Cerrá con 5 min de estiramiento"
+     "Entrá en calor con movilidad de muñecas y hombros",
+     "Pecho, bíceps y hombro",
+     "Pino básico al final del hombro",
+     "Marcá todo en la pestaña Rutina"
     ]
    },
    {
@@ -508,11 +503,26 @@
   "6": [
    {
     "a": "10:00",
-    "b": "10:15",
+    "b": "11:15",
+    "t": "Gym: front lever + tríceps",
+    "c": "trn",
+    "chk": true,
+    "k": "trn1000",
+    "n": "Prioridad: front lever (y bandera)",
+    "st": [
+     "Calentamiento de hombros y escápulas",
+     "Front lever primero",
+     "Bandera, tirón y core",
+     "Cerrá con tríceps"
+    ]
+   },
+   {
+    "a": "11:30",
+    "b": "11:45",
     "t": "Logística 15 min",
     "c": "lg",
     "chk": true,
-    "k": "lg1000",
+    "k": "lg1130",
     "n": "Curso de cadena de suministro",
     "st": [
      "Hacé la próxima lección del curso",
