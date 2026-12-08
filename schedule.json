@@ -65,21 +65,30 @@
     "b": "13:20",
     "c": "voc",
     "chk": true,
-    "t": "Lectura de vocabulario 15-20 min",
-    "n": "Palabras nuevas",
+    "t": "Vocabulario con videos o podcast 15-20 min",
+    "n": "Escuchar y anotar palabras nuevas",
     "st": [
-     "Buscá una palabra de tu zona en el Diccionario de americanismos",
-     "Compará con lo que dice el DLE",
-     "Anotá 2 palabras y usalas mañana"
+     "Poné un video o episodio corto (podés escucharlo mientras almorzás)",
+     "Cada vez que aparezca una palabra que no usás, anotala en el celular",
+     "Al final elegí 3 palabras y armá una frase con cada una",
+     "Usá al menos una en una charla o mensaje hoy"
     ],
     "ln": [
      [
-      "Diccionario de americanismos",
-      "https://www.rae.es/recursos/diccionarios/damer"
+      "YouTube: palabras que deberías conocer",
+      "https://www.youtube.com/results?search_query=palabras+que+deberías+conocer+vocabulario"
      ],
      [
-      "Palabra del día (DLE)",
-      "https://dle.rae.es"
+      "YouTube: cómo hablar mejor y ampliar vocabulario",
+      "https://www.youtube.com/results?search_query=como+ampliar+tu+vocabulario+y+hablar+mejor"
+     ],
+     [
+      "TED en Español (charlas cortas)",
+      "https://www.youtube.com/@TEDenEspanol"
+     ],
+     [
+      "Spotify: podcasts de vocabulario",
+      "https://open.spotify.com/search/vocabulario%20español/podcasts"
      ]
     ],
     "tr": "voc"
@@ -354,21 +363,30 @@
     "b": "13:20",
     "c": "voc",
     "chk": true,
-    "t": "Lectura de vocabulario 15-20 min",
-    "n": "Palabras nuevas",
+    "t": "Vocabulario con videos o podcast 15-20 min",
+    "n": "Escuchar y anotar palabras nuevas",
     "st": [
-     "Buscá una palabra de tu zona en el Diccionario de americanismos",
-     "Compará con lo que dice el DLE",
-     "Anotá 2 palabras y usalas mañana"
+     "Poné un video o episodio corto (podés escucharlo mientras almorzás)",
+     "Cada vez que aparezca una palabra que no usás, anotala en el celular",
+     "Al final elegí 3 palabras y armá una frase con cada una",
+     "Usá al menos una en una charla o mensaje hoy"
     ],
     "ln": [
      [
-      "Diccionario de americanismos",
-      "https://www.rae.es/recursos/diccionarios/damer"
+      "YouTube: palabras que deberías conocer",
+      "https://www.youtube.com/results?search_query=palabras+que+deberías+conocer+vocabulario"
      ],
      [
-      "Palabra del día (DLE)",
-      "https://dle.rae.es"
+      "YouTube: cómo hablar mejor y ampliar vocabulario",
+      "https://www.youtube.com/results?search_query=como+ampliar+tu+vocabulario+y+hablar+mejor"
+     ],
+     [
+      "TED en Español (charlas cortas)",
+      "https://www.youtube.com/@TEDenEspanol"
+     ],
+     [
+      "Spotify: podcasts de vocabulario",
+      "https://open.spotify.com/search/vocabulario%20español/podcasts"
      ]
     ],
     "tr": "voc"
@@ -661,23 +679,29 @@
    {
     "a": "21:30",
     "b": "21:50",
-    "t": "Lectura de vocabulario 15-20 min",
+    "t": "Vocabulario con videos o podcast 15-20 min",
     "c": "voc",
     "chk": true,
     "k": "voc2130",
-    "n": "Etimologías y repaso",
+    "n": "Repaso de la semana",
     "st": [
-     "Escuchá un episodio de etimologías",
-     "Repasá en Anki las palabras de la semana"
+     "Mirá un video o episodio más largo (charla, entrevista o documental corto)",
+     "Anotá las palabras nuevas que escuches",
+     "Repasá las palabras que anotaste en la semana",
+     "Elegí tus 3 favoritas para usar la próxima semana"
     ],
     "ln": [
      [
-      "Podcast: Filología y etimologías",
-      "https://podnews.net/podcast/i7bc9"
+      "TED en Español",
+      "https://www.youtube.com/@TEDenEspanol"
      ],
      [
-      "Anki (repaso de palabras)",
-      "https://apps.ankiweb.net"
+      "YouTube: etimología y origen de palabras",
+      "https://www.youtube.com/results?search_query=origen+de+las+palabras+etimologia"
+     ],
+     [
+      "Spotify: podcasts de vocabulario",
+      "https://open.spotify.com/search/vocabulario%20español/podcasts"
      ]
     ],
     "tr": "voc"
@@ -818,8 +842,8 @@
    "u": "Episodio"
   },
   "voc": {
-   "n": "Vocabulario (lectura)",
-   "u": "Episodio"
+   "n": "Vocabulario (videos y podcast)",
+   "u": "Video o episodio"
   }
  }
 }
