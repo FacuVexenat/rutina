@@ -68,6 +68,7 @@ button.chip{font:inherit;touch-action:manipulation}
 .sg{display:flex;gap:6px;margin:10px 0}
 .sg button{flex:1;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;padding:8px 0;font:inherit;font-size:13px;cursor:pointer}
 .sg button.on{border-color:var(--ac);outline:1.5px solid var(--ac);color:var(--ac);font-weight:600}
+.tpw{margin-top:6px}.tpb{font:inherit;font-size:12px;font-weight:600;border:1px solid var(--ac);background:var(--ac);color:#fff;border-radius:999px;padding:5px 10px;margin:0 6px 4px 0;cursor:pointer;touch-action:manipulation}.tpb.sec{background:transparent;color:var(--ac)}
 .les{display:block;color:var(--ac)!important;font-weight:600;font-size:12px;margin-top:2px}
 .tk{margin-top:8px}.tk .bar{margin:4px 0 0}
 .gh{font-size:13px;font-weight:600;margin:14px 0 6px;color:var(--mu)}
@@ -119,7 +120,7 @@ svg.ch{width:100%;height:auto;display:block}svg.ch text{fill:var(--mu);font-size
 <div class="sub" id="wsub"></div>
 <div class="bar"><i id="wbar"></i></div>
 </div>
-<div class="card"><h2 style="margin-top:0">📈 Avance del plan de estudio</h2><div class="msg" style="margin:0 0 4px">Cada sesión que completás te lleva a la clase siguiente.</div><div id="trk"></div></div>
+<div class="card"><h2 style="margin-top:0">📈 Avance del plan de estudio</h2><div class="msg" style="margin:0 0 4px">El tema se mantiene igual todos los días hasta que tocás "Tema terminado".</div><div id="trk"></div></div>
 <div id="wcat"></div>
 </section>
 <section id="v-gym" hidden>
@@ -261,7 +262,8 @@ function prog(wd){var t=0,d=0;(S.days[wd]||[]).forEach(function(it){if(it.chk){t
 function fmt(m){var hh=Math.floor(m/60),mm=m%60;return hh?(hh+' h'+(mm?' '+mm:'')):(mm+' min')}
 var SEQ={};
 function seq(){var L={};Object.keys(st).forEach(function(k){if(k.charAt(0)==='_'||!st[k])return;var i=k.indexOf(':'),d=k.slice(0,i),kk=k.slice(i+1),p=d.split('-');var wd=new Date(+p[0],+p[1]-1,+p[2]).getDay();var it=(S.days[wd]||[]).filter(function(x){return x.k===kk})[0];if(it&&it.tr)(L[it.tr]=L[it.tr]||[]).push([d,it.a,k])});Object.keys(L).forEach(function(t){L[t].sort(function(a,b){return a[0]<b[0]?-1:a[0]>b[0]?1:a[1]<b[1]?-1:1})});return L}
-function lesson(it,k){if(!it.tr||!S.tracks||!S.tracks[it.tr])return null;var T=S.tracks[it.tr],L=SEQ[it.tr]||[],ix=-1;L.forEach(function(x,j){if(x[2]===k)ix=j});var n=ix>=0?ix+1:L.length+1,ti=T.l&&T.l[n-1];return T.u+' '+n+(ti?': '+ti:(T.l&&n>T.l.length?' · plan completo, repasá lo que quieras':''))}
+function tpIdx(t){var T=S.tracks&&S.tracks[t];if(!T)return 0;var v=(st._tp||{})[t];return typeof v==='number'?v:0}
+function lesson(it,k){if(!it.tr||!S.tracks||!S.tracks[it.tr])return null;var T=S.tracks[it.tr],ix=tpIdx(it.tr);if(T.l&&ix>=T.l.length)return 'Plan completo 🎉 · repasá lo que quieras';return T.u+' '+(ix+1)+(T.l?' de '+T.l.length+': '+T.l[ix]:'')}
 function render(){
   if(!S)return;
   SEQ=seq();
@@ -285,7 +287,7 @@ function render(){
     if(cur){t.appendChild(h('span',{class:'tag',text:'AHORA'}));t.appendChild(document.createElement('br'))}
     t.appendChild(document.createTextNode(it.t));
     if(it.n)t.appendChild(h('small',{text:it.n}));
-    var ls=lesson(it,k);if(ls)t.appendChild(h('small',{class:'les',text:'▶ '+ls}));
+    var ls=lesson(it,k);if(ls){t.appendChild(h('small',{class:'les',text:'▶ '+ls}));var TT=S.tracks[it.tr],ti=tpIdx(it.tr),bw=h('div',{class:'tpw'});if(TT.l&&ti<TT.l.length)bw.appendChild(h('button',{type:'button',class:'tpb','data-tp':it.tr,text:'✓ Tema terminado'}));if(ti>0)bw.appendChild(h('button',{type:'button',class:'tpb sec','data-tpb':it.tr,text:'↩ Tema anterior'}));t.appendChild(bw)}
     if(it.st){
       var op=!!opened[k];
       t.appendChild(h('span',{class:'more','data-o':k,text:op?'Ocultar pasos ▴':'Ver pasos ▾'}));
@@ -310,7 +312,7 @@ function render(){
   $('wsub').textContent=$('wlbl').textContent+' · '+dn2+' de '+tot+' tareas hechas';
   $('wbar').style.width=(tot?dn2/tot*100:0)+'%';
   var tk=$('trk');tk.textContent='';
-  Object.keys(S.tracks||{}).forEach(function(t){var T=S.tracks[t],c=(SEQ[t]||[]).length;if(!T.l&&!c)return;var tot=T.l?T.l.length:0;var bx=h('div',{class:'tk'},[h('div',{class:'row'},[h('b',{text:T.n}),h('small',{text:tot?Math.min(c,tot)+' de '+tot+' completadas':c+' completadas'})])]);if(tot)bx.appendChild(h('div',{class:'bar'},[h('i',{style:'width:'+Math.min(100,c/tot*100)+'%'})]));tk.appendChild(bx)});
+  Object.keys(S.tracks||{}).forEach(function(t){var T=S.tracks[t],c=tpIdx(t);if(!T.l&&!c)return;var tot=T.l?T.l.length:0;var bx=h('div',{class:'tk'},[h('div',{class:'row'},[h('b',{text:T.n}),h('small',{text:tot?Math.min(c,tot)+' de '+tot+' temas terminados'+(c<tot?' · ahora: '+T.l[c]:''):c+' completadas'})])]);if(tot)bx.appendChild(h('div',{class:'bar'},[h('i',{style:'width:'+Math.min(100,c/tot*100)+'%'})]));tk.appendChild(bx)});
   var wc=$('wcat');wc.textContent='';
   Object.keys(per).forEach(function(c){var o=per[c];wc.appendChild(h('div',{class:'card',style:'border-left:5px solid '+S.cat[c][1]},[h('div',{class:'row'},[h('b',{text:S.cat[c][0]}),h('small',{text:o.nd+' de '+o.n+' sesiones'})]),h('div',{class:'row'},[h('small',{text:'Tiempo hecho'}),h('span',{text:fmt(o.d)+' de '+fmt(o.p)})])]))});
   rendP();rendW();rendG();rendF();
@@ -672,6 +674,7 @@ document.addEventListener('change',function(ev){
 document.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.dataset&&ev.target.dataset.cf&&ev.target.tagName==='INPUT')ev.target.blur()});
 function goDay(dl){var d=dateOf(sel);d.setDate(d.getDate()+dl);var mon=function(x){var y=new Date(x);y.setHours(0,0,0,0);y.setDate(y.getDate()-((y.getDay()+6)%7));return y};wk=Math.round((mon(d)-mon(now))/(7*864e5));sel=d.getDay();render()}
 document.addEventListener('click',function(ev){var b=ev.target.closest('[data-dn]');if(b)goDay(+b.dataset.dn)});
+document.addEventListener('click',function(ev){var b=ev.target.closest('[data-tp],[data-tpb]');if(!b)return;var t=b.dataset.tp||b.dataset.tpb,T=S.tracks[t];if(!T)return;var tp=st._tp||(st._tp={}),cur=tpIdx(t);if(b.dataset.tp){tp[t]=T.l?Math.min(cur+1,T.l.length):cur+1}else{tp[t]=Math.max(0,cur-1)}save();render()});
 function goTab(n){Array.prototype.forEach.call(document.querySelectorAll('#tabs button'),function(x){x.classList.toggle('on',x.dataset.t===n)});['hoy','sem','gym','pen','fin','mas'].forEach(function(t){$('v-'+t).hidden=(t!==n)});window.scrollTo(0,0)}
 $('padd').onclick=function(){
   var v=$('ptt').value.trim();if(!v){$('ptt').focus();return}

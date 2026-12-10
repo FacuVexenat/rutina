@@ -9,7 +9,7 @@
    "#1D9E75"
   ],
   "stu": [
-   "Datos",
+   "Datos (Python/SQL)",
    "#7F77DD"
   ],
   "lg": [
@@ -17,7 +17,7 @@
    "#EF9F27"
   ],
   "voc": [
-   "Vocabulario",
+   "Podcast de palabras",
    "#D4537E"
   ],
   "eng": [
@@ -60,38 +60,33 @@
     "k": "wrk0800"
    },
    {
-    "k": "voc1300",
-    "a": "13:00",
-    "b": "13:20",
-    "c": "voc",
+    "c": "lg",
     "chk": true,
-    "t": "Vocabulario con videos o podcast 15-20 min",
-    "n": "Escuchar y anotar palabras nuevas",
+    "t": "Logística 20 min (almuerzo)",
+    "n": "Logística",
+    "tr": "log",
     "st": [
-     "Poné un video o episodio corto (podés escucharlo mientras almorzás)",
-     "Cada vez que aparezca una palabra que no usás, anotala en el celular",
-     "Al final elegí 3 palabras y armá una frase con cada una",
-     "Usá al menos una en una charla o mensaje hoy"
+     "Leé o mirá sobre el tema que aparece abajo (▶)",
+     "Anotá 1 idea que sirva para tu trabajo",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
     ],
     "ln": [
      [
-      "YouTube: palabras que deberías conocer",
-      "https://www.youtube.com/results?search_query=palabras+que+deberías+conocer+vocabulario"
+      "Curso gratis: Cadena de suministro (Alison)",
+      "https://alison.com/es/curso/gestion-de-la-cadena-de-suministro-y-logistica"
      ],
      [
-      "YouTube: cómo hablar mejor y ampliar vocabulario",
-      "https://www.youtube.com/results?search_query=como+ampliar+tu+vocabulario+y+hablar+mejor"
+      "Libro gratis: Logística comercial",
+      "https://libreria.educacion.gob.es/ebook/176064/free_download"
      ],
      [
-      "TED en Español (charlas cortas)",
-      "https://www.youtube.com/@TEDenEspanol"
-     ],
-     [
-      "Spotify: podcasts de vocabulario",
-      "https://open.spotify.com/search/vocabulario%20español/podcasts"
+      "YouTube: el tema en video",
+      "https://www.youtube.com/results?search_query=logistica+cadena+de+suministro+clase"
      ]
     ],
-    "tr": "voc"
+    "k": "lg1300",
+    "a": "13:00",
+    "b": "13:20"
    },
    {
     "a": "20:00",
@@ -137,25 +132,30 @@
     ]
    },
    {
-    "a": "22:30",
-    "b": "23:30",
-    "t": "Datos 1 h",
     "c": "stu",
     "chk": true,
-    "k": "stu2230",
-    "n": "Python",
+    "t": "Python 1 h",
+    "n": "Datos: Python",
+    "tr": "py",
     "st": [
-     "Seguí con el próximo ejercicio",
-     "Escribí el código vos, sin copiar",
-     "Anotá lo que no entendiste"
+     "Estudiá el tema que aparece abajo (▶)",
+     "Hacé ejercicios de ese mismo tema, escribiendo vos el código",
+     "Anotá lo que no entendiste",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
     ],
     "ln": [
      [
       "freeCodeCamp: Python en español",
       "https://www.freecodecamp.org/espanol/learn"
+     ],
+     [
+      "YouTube: el tema en video",
+      "https://www.youtube.com/results?search_query=python+curso+desde+cero"
      ]
     ],
-    "tr": "py"
+    "k": "stu2230",
+    "a": "22:30",
+    "b": "23:30"
    }
   ],
   "2": [
@@ -176,44 +176,30 @@
     "k": "wrk0800"
    },
    {
-    "a": "13:00",
-    "b": "13:15",
-    "t": "Logística 15 min",
-    "c": "lg",
-    "chk": true,
-    "k": "lg1300",
-    "n": "Curso de cadena de suministro",
-    "st": [
-     "Hacé la próxima lección del curso",
-     "Anotá 1 idea útil para tu trabajo"
-    ],
-    "ln": [
-     [
-      "Curso gratis: Cadena de suministro (Alison)",
-      "https://alison.com/es/curso/gestion-de-la-cadena-de-suministro-y-logistica"
-     ]
-    ],
-    "tr": "cur"
-   },
-   {
-    "a": "18:00",
-    "b": "18:30",
-    "t": "Inglés 30 min",
     "c": "eng",
     "chk": true,
-    "k": "eng1800",
-    "n": "Práctica diaria",
+    "t": "Inglés 30 min",
+    "n": "Inglés",
+    "tr": "gram",
     "st": [
-     "Hacé una lección corta",
-     "Repetí en voz alta 5 frases"
+     "Estudiá el tema de gramática que aparece abajo (▶)",
+     "Escuchá o leé ejemplos de ese tema",
+     "Decí o escribí 5 frases propias con ese tema",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
     ],
     "ln": [
      [
-      "BBC Learning English",
-      "https://www.bbc.co.uk/learningenglish"
+      "BBC Learning English: gramática",
+      "https://www.bbc.co.uk/learningenglish/english/course/intermediate"
+     ],
+     [
+      "YouTube: el tema explicado",
+      "https://www.youtube.com/results?search_query=english+grammar+explained+for+spanish+speakers"
      ]
     ],
-    "tr": "gram"
+    "k": "eng1800",
+    "a": "18:00",
+    "b": "18:30"
    },
    {
     "a": "18:30",
@@ -255,34 +241,58 @@
     "k": "fam2135"
    },
    {
-    "k": "fr2205",
-    "a": "22:05",
-    "b": "23:00",
-    "c": "fr",
+    "c": "stu",
     "chk": true,
-    "t": "Libre"
+    "t": "SQL 1 h",
+    "n": "Datos: SQL",
+    "tr": "sql",
+    "st": [
+     "Estudiá el tema que aparece abajo (▶)",
+     "Practicá consultas de ese tema en SQLBolt",
+     "Anotá lo que no entendiste",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
+    ],
+    "ln": [
+     [
+      "SQLBolt (práctica de SQL)",
+      "https://sqlbolt.com"
+     ],
+     [
+      "YouTube: el tema en video",
+      "https://www.youtube.com/results?search_query=curso+sql+desde+cero"
+     ]
+    ],
+    "k": "stu2205",
+    "a": "22:05",
+    "b": "23:05"
    }
   ],
   "3": [
    {
-    "a": "07:30",
-    "b": "07:50",
-    "t": "Viaje: lectura de logística 20 min",
-    "c": "lg",
+    "c": "eng",
     "chk": true,
-    "k": "lg0730",
-    "n": "Libro de Logística comercial",
+    "t": "Viaje: inglés 30 min",
+    "n": "Inglés",
+    "tr": "gram",
     "st": [
-     "Leé desde el celular (el libro es PDF)",
-     "Subrayá 3 términos de transporte o almacén"
+     "Estudiá el tema de gramática que aparece abajo (▶)",
+     "Escuchá o leé ejemplos de ese tema",
+     "Decí o escribí 5 frases propias con ese tema",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
     ],
     "ln": [
      [
-      "Libro gratis: Logística comercial",
-      "https://libreria.educacion.gob.es/ebook/176064/free_download"
+      "BBC Learning English: gramática",
+      "https://www.bbc.co.uk/learningenglish/english/course/intermediate"
+     ],
+     [
+      "YouTube: el tema explicado",
+      "https://www.youtube.com/results?search_query=english+grammar+explained+for+spanish+speakers"
      ]
     ],
-    "tr": "lib"
+    "k": "eng0730",
+    "a": "07:30",
+    "b": "08:00"
    },
    {
     "a": "09:00",
@@ -291,29 +301,6 @@
     "c": "wrk",
     "chk": true,
     "k": "wrk0900"
-   },
-   {
-    "a": "18:00",
-    "b": "18:30",
-    "t": "Viaje: inglés 30 min",
-    "c": "eng",
-    "chk": true,
-    "k": "eng1800",
-    "n": "Escuchar y practicar",
-    "st": [
-     "Mirá una charla corta con subtítulos en inglés",
-     "Resumila en voz alta, en 5 frases"
-    ],
-    "ln": [
-     [
-      "TED Talks",
-      "https://www.ted.com/talks"
-     ],
-     [
-      "Cambridge English: actividades",
-      "https://www.cambridgeenglish.org/learning-english/"
-     ]
-    ]
    },
    {
     "k": "fr2015",
@@ -332,12 +319,30 @@
     "k": "fam2130"
    },
    {
-    "a": "22:00",
-    "b": "23:00",
-    "t": "Libre",
-    "c": "fr",
+    "c": "stu",
     "chk": true,
-    "k": "fr2200"
+    "t": "SQL 1 h",
+    "n": "Datos: SQL",
+    "tr": "sql",
+    "st": [
+     "Estudiá el tema que aparece abajo (▶)",
+     "Practicá consultas de ese tema en SQLBolt",
+     "Anotá lo que no entendiste",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
+    ],
+    "ln": [
+     [
+      "SQLBolt (práctica de SQL)",
+      "https://sqlbolt.com"
+     ],
+     [
+      "YouTube: el tema en video",
+      "https://www.youtube.com/results?search_query=curso+sql+desde+cero"
+     ]
+    ],
+    "k": "stu2200",
+    "a": "22:00",
+    "b": "23:00"
    }
   ],
   "4": [
@@ -358,38 +363,33 @@
     "k": "wrk0800"
    },
    {
-    "k": "voc1300",
-    "a": "13:00",
-    "b": "13:20",
-    "c": "voc",
+    "c": "lg",
     "chk": true,
-    "t": "Vocabulario con videos o podcast 15-20 min",
-    "n": "Escuchar y anotar palabras nuevas",
+    "t": "Logística 20 min (almuerzo)",
+    "n": "Logística",
+    "tr": "log",
     "st": [
-     "Poné un video o episodio corto (podés escucharlo mientras almorzás)",
-     "Cada vez que aparezca una palabra que no usás, anotala en el celular",
-     "Al final elegí 3 palabras y armá una frase con cada una",
-     "Usá al menos una en una charla o mensaje hoy"
+     "Leé o mirá sobre el tema que aparece abajo (▶)",
+     "Anotá 1 idea que sirva para tu trabajo",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
     ],
     "ln": [
      [
-      "YouTube: palabras que deberías conocer",
-      "https://www.youtube.com/results?search_query=palabras+que+deberías+conocer+vocabulario"
+      "Curso gratis: Cadena de suministro (Alison)",
+      "https://alison.com/es/curso/gestion-de-la-cadena-de-suministro-y-logistica"
      ],
      [
-      "YouTube: cómo hablar mejor y ampliar vocabulario",
-      "https://www.youtube.com/results?search_query=como+ampliar+tu+vocabulario+y+hablar+mejor"
+      "Libro gratis: Logística comercial",
+      "https://libreria.educacion.gob.es/ebook/176064/free_download"
      ],
      [
-      "TED en Español (charlas cortas)",
-      "https://www.youtube.com/@TEDenEspanol"
-     ],
-     [
-      "Spotify: podcasts de vocabulario",
-      "https://open.spotify.com/search/vocabulario%20español/podcasts"
+      "YouTube: el tema en video",
+      "https://www.youtube.com/results?search_query=logistica+cadena+de+suministro+clase"
      ]
     ],
-    "tr": "voc"
+    "k": "lg1300",
+    "a": "13:00",
+    "b": "13:20"
    },
    {
     "a": "20:00",
@@ -434,53 +434,58 @@
     ]
    },
    {
-    "a": "22:30",
-    "b": "23:30",
-    "t": "Datos 1 h",
     "c": "stu",
     "chk": true,
-    "k": "stu2230",
-    "n": "Estadística y machine learning",
+    "t": "Python 1 h",
+    "n": "Datos: Python",
+    "tr": "py",
     "st": [
-     "Un tema de estadística (promedio, desvío…)",
-     "Después, una lección de Kaggle (Intro to Machine Learning)"
+     "Estudiá el tema que aparece abajo (▶)",
+     "Hacé ejercicios de ese mismo tema, escribiendo vos el código",
+     "Anotá lo que no entendiste",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
     ],
     "ln": [
      [
-      "Khan Academy: estadística",
-      "https://es.khanacademy.org/math/statistics-probability"
+      "freeCodeCamp: Python en español",
+      "https://www.freecodecamp.org/espanol/learn"
      ],
      [
-      "Kaggle Learn",
-      "https://www.kaggle.com/learn"
+      "YouTube: el tema en video",
+      "https://www.youtube.com/results?search_query=python+curso+desde+cero"
      ]
     ],
-    "tr": "ml"
+    "k": "stu2230",
+    "a": "22:30",
+    "b": "23:30"
    }
   ],
   "5": [
    {
-    "a": "07:30",
-    "b": "08:00",
-    "t": "Viaje: inglés 30 min",
     "c": "eng",
     "chk": true,
-    "k": "eng0730",
-    "n": "Escuchar y practicar",
+    "t": "Viaje: inglés 30 min",
+    "n": "Inglés",
+    "tr": "gram",
     "st": [
-     "Mirá una charla corta con subtítulos en inglés",
-     "Resumila en voz alta, en 5 frases"
+     "Estudiá el tema de gramática que aparece abajo (▶)",
+     "Escuchá o leé ejemplos de ese tema",
+     "Decí o escribí 5 frases propias con ese tema",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
     ],
     "ln": [
      [
-      "TED Talks",
-      "https://www.ted.com/talks"
+      "BBC Learning English: gramática",
+      "https://www.bbc.co.uk/learningenglish/english/course/intermediate"
      ],
      [
-      "Cambridge English: actividades",
-      "https://www.cambridgeenglish.org/learning-english/"
+      "YouTube: el tema explicado",
+      "https://www.youtube.com/results?search_query=english+grammar+explained+for+spanish+speakers"
      ]
-    ]
+    ],
+    "k": "eng0730",
+    "a": "07:30",
+    "b": "08:00"
    },
    {
     "a": "09:00",
@@ -491,24 +496,63 @@
     "k": "wrk0900"
    },
    {
-    "a": "18:00",
-    "b": "18:20",
-    "t": "Viaje: lectura de logística 20 min",
-    "c": "lg",
+    "c": "voc",
     "chk": true,
-    "k": "lg1800",
-    "n": "Curso en inglés (se audita gratis)",
+    "t": "Podcast de palabras 20 min (almuerzo)",
+    "n": "Vocabulario",
+    "tr": "voc",
     "st": [
-     "Mirá un video del curso",
-     "Anotá 3 palabras de logística en inglés"
+     "Escuchá un video o podcast sobre el tema que aparece abajo (▶)",
+     "Anotá las palabras nuevas en el celular",
+     "Usá al menos una hoy en una charla o mensaje",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
     ],
     "ln": [
      [
-      "MIT: Supply Chain Fundamentals",
-      "https://micromasters.mit.edu/scm/"
+      "YouTube: palabras que deberías conocer",
+      "https://www.youtube.com/results?search_query=palabras+que+deberías+conocer+vocabulario"
+     ],
+     [
+      "TED en Español",
+      "https://www.youtube.com/@TEDenEspanol"
+     ],
+     [
+      "Spotify: podcasts de vocabulario",
+      "https://open.spotify.com/search/vocabulario%20español/podcasts"
      ]
     ],
-    "tr": "mit"
+    "k": "voc1300",
+    "a": "13:00",
+    "b": "13:20"
+   },
+   {
+    "c": "lg",
+    "chk": true,
+    "t": "Viaje: logística 20 min",
+    "n": "Logística",
+    "tr": "log",
+    "st": [
+     "Leé o mirá sobre el tema que aparece abajo (▶)",
+     "Anotá 1 idea que sirva para tu trabajo",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
+    ],
+    "ln": [
+     [
+      "Curso gratis: Cadena de suministro (Alison)",
+      "https://alison.com/es/curso/gestion-de-la-cadena-de-suministro-y-logistica"
+     ],
+     [
+      "Libro gratis: Logística comercial",
+      "https://libreria.educacion.gob.es/ebook/176064/free_download"
+     ],
+     [
+      "YouTube: el tema en video",
+      "https://www.youtube.com/results?search_query=logistica+cadena+de+suministro+clase"
+     ]
+    ],
+    "k": "lg1800",
+    "a": "18:00",
+    "b": "18:20"
    },
    {
     "a": "20:15",
@@ -552,43 +596,59 @@
   ],
   "6": [
    {
-    "a": "11:30",
-    "b": "11:45",
-    "t": "Logística 15 min",
+    "c": "stu",
+    "chk": true,
+    "t": "Python 1 h",
+    "n": "Datos: Python",
+    "tr": "py",
+    "st": [
+     "Estudiá el tema que aparece abajo (▶)",
+     "Hacé ejercicios de ese mismo tema, escribiendo vos el código",
+     "Anotá lo que no entendiste",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
+    ],
+    "ln": [
+     [
+      "freeCodeCamp: Python en español",
+      "https://www.freecodecamp.org/espanol/learn"
+     ],
+     [
+      "YouTube: el tema en video",
+      "https://www.youtube.com/results?search_query=python+curso+desde+cero"
+     ]
+    ],
+    "k": "stu1000",
+    "a": "10:00",
+    "b": "11:00"
+   },
+   {
     "c": "lg",
     "chk": true,
-    "k": "lg1130",
-    "n": "Curso de cadena de suministro",
+    "t": "Logística 20 min",
+    "n": "Logística",
+    "tr": "log",
     "st": [
-     "Hacé la próxima lección del curso",
-     "Anotá 1 idea útil para tu trabajo"
+     "Leé o mirá sobre el tema que aparece abajo (▶)",
+     "Anotá 1 idea que sirva para tu trabajo",
+     "Cuando lo entiendas bien, tocá \"Tema terminado\" para pasar al siguiente"
     ],
     "ln": [
      [
       "Curso gratis: Cadena de suministro (Alison)",
       "https://alison.com/es/curso/gestion-de-la-cadena-de-suministro-y-logistica"
-     ]
-    ],
-    "tr": "cur"
-   },
-   {
-    "a": "18:00",
-    "b": "18:30",
-    "t": "Inglés 30 min",
-    "c": "eng",
-    "chk": true,
-    "k": "eng1800",
-    "n": "Escritura",
-    "st": [
-     "Escribí 5 o 6 líneas sobre tu semana",
-     "Pegalas en Write & Improve y corregí"
-    ],
-    "ln": [
+     ],
      [
-      "Write & Improve (corrige tu texto)",
-      "https://writeandimprove.com"
+      "Libro gratis: Logística comercial",
+      "https://libreria.educacion.gob.es/ebook/176064/free_download"
+     ],
+     [
+      "YouTube: el tema en video",
+      "https://www.youtube.com/results?search_query=logistica+cadena+de+suministro+clase"
      ]
-    ]
+    ],
+    "k": "lg1130",
+    "a": "11:30",
+    "b": "11:50"
    },
    {
     "a": "20:00",
@@ -645,66 +705,12 @@
     "k": "fr0900"
    },
    {
-    "a": "18:00",
-    "b": "19:00",
-    "t": "Datos 1 h",
-    "c": "stu",
-    "chk": true,
-    "k": "stu1800",
-    "n": "Repaso de la semana",
-    "st": [
-     "Repasá lo de la semana",
-     "Rehacé un ejercicio que te costó",
-     "Anotá qué sigue"
-    ],
-    "ln": [
-     [
-      "freeCodeCamp: Python en español",
-      "https://www.freecodecamp.org/espanol/learn"
-     ],
-     [
-      "SQLBolt (práctica de SQL)",
-      "https://sqlbolt.com"
-     ]
-    ]
-   },
-   {
     "a": "21:00",
     "b": "21:30",
     "t": "Cena",
     "c": "fam",
     "chk": true,
     "k": "fam2100"
-   },
-   {
-    "a": "21:30",
-    "b": "21:50",
-    "t": "Vocabulario con videos o podcast 15-20 min",
-    "c": "voc",
-    "chk": true,
-    "k": "voc2130",
-    "n": "Repaso de la semana",
-    "st": [
-     "Mirá un video o episodio más largo (charla, entrevista o documental corto)",
-     "Anotá las palabras nuevas que escuches",
-     "Repasá las palabras que anotaste en la semana",
-     "Elegí tus 3 favoritas para usar la próxima semana"
-    ],
-    "ln": [
-     [
-      "TED en Español",
-      "https://www.youtube.com/@TEDenEspanol"
-     ],
-     [
-      "YouTube: etimología y origen de palabras",
-      "https://www.youtube.com/results?search_query=origen+de+las+palabras+etimologia"
-     ],
-     [
-      "Spotify: podcasts de vocabulario",
-      "https://open.spotify.com/search/vocabulario%20español/podcasts"
-     ]
-    ],
-    "tr": "voc"
    },
    {
     "a": "22:00",
@@ -731,7 +737,7 @@
  "tracks": {
   "py": {
    "n": "Python",
-   "u": "Clase",
+   "u": "Tema",
    "l": [
     "Instalar y primer programa (print, variables)",
     "Tipos de datos y operadores",
@@ -755,7 +761,7 @@
   },
   "sql": {
    "n": "SQL",
-   "u": "Clase",
+   "u": "Tema",
    "l": [
     "SELECT: pedir columnas",
     "WHERE: filtrar filas",
@@ -777,32 +783,32 @@
     "Proyecto: preguntas de negocio sobre una base"
    ]
   },
-  "ml": {
-   "n": "Estadística y ML",
-   "u": "Clase",
+  "log": {
+   "n": "Logística",
+   "u": "Tema",
    "l": [
-    "Media, mediana y moda",
-    "Dispersión: varianza y desvío",
-    "Distribuciones y la normal",
-    "Probabilidad básica",
-    "Muestreo e intervalos de confianza",
-    "Test de hipótesis y p-valor",
-    "Correlación y regresión lineal",
-    "Qué es machine learning",
-    "Entrenar, validar y testear",
-    "Regresión con scikit-learn",
-    "Clasificación: árboles y regresión logística",
-    "Métricas: accuracy, precisión y recall",
-    "Sobreajuste",
-    "Validación cruzada",
-    "Feature engineering",
-    "Clustering con k-means",
-    "Proyecto en Kaggle (Titanic)",
-    "Repaso general"
+    "Qué es la cadena de suministro",
+    "Funciones de la logística",
+    "Gestión de pedidos",
+    "Compras y aprovisionamiento",
+    "Gestión de inventarios (stock de seguridad, punto de pedido)",
+    "Almacenamiento y layout del depósito",
+    "Picking y preparación de pedidos",
+    "Embalaje y unitarización (pallets)",
+    "Transporte: modos y costos",
+    "Planificación de rutas y última milla",
+    "Centros de distribución",
+    "Indicadores logísticos (KPIs)",
+    "Costos logísticos",
+    "Logística inversa",
+    "Sistemas: WMS, TMS y ERP",
+    "Previsión de la demanda",
+    "Logística internacional e Incoterms",
+    "Repaso y caso práctico"
    ]
   },
   "gram": {
-   "n": "Gramática de inglés",
+   "n": "Inglés (gramática)",
    "u": "Tema",
    "l": [
     "Presente simple",
@@ -825,25 +831,21 @@
     "Repaso B"
    ]
   },
-  "lib": {
-   "n": "Libro de Logística comercial",
-   "u": "Lectura"
-  },
-  "cur": {
-   "n": "Curso de cadena de suministro",
-   "u": "Módulo"
-  },
-  "mit": {
-   "n": "MIT: Supply Chain Fundamentals",
-   "u": "Video"
-  },
-  "pod": {
-   "n": "Vocabulario con podcast",
-   "u": "Episodio"
-  },
   "voc": {
-   "n": "Vocabulario (videos y podcast)",
-   "u": "Video o episodio"
+   "n": "Podcast de palabras",
+   "u": "Tema",
+   "l": [
+    "Palabras para el trabajo y las reuniones",
+    "Conectores para hablar mejor",
+    "Sinónimos de palabras que repetís mucho",
+    "Verbos precisos (en vez de \"hacer\" o \"poner\")",
+    "Palabras de negocios y finanzas",
+    "Palabras de tecnología y datos",
+    "Expresiones para dar tu opinión",
+    "Palabras para mails formales",
+    "Origen de las palabras (etimología)",
+    "Repaso de tus palabras anotadas"
+   ]
   }
  }
 }
